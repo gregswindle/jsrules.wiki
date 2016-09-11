@@ -1,0 +1,11 @@
+# Welcome to the jsrules wiki!
+
+This wiki is a work in progress. For now, it's a notepad for examples.
+
+## Examples
+
+### Enforce access control to a URL by geo-locale
+
+In this example, a `namespaceParser` factory is used to evaluate `jsrules.Variable`s at runtime:
+
+[View the plunker example](https://plnkr.co/edit/DUugd04ZRNoZm0HxrZHV)
