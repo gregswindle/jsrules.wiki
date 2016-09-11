@@ -6,6 +6,6 @@ This wiki is a work in progress. For now, it's a notepad for examples.
 
 ### Enforce access control to a URL by geo-locale
 
-In this example, a `namespaceParser` factory is used to evaluate `jsrules.Variable`s at runtime:
+In this Angular v1.5.8 example, a `namespaceParser` factory is used to evaluate `jsrules.Variable`s at runtime:
 
 [View the plunker example](https://plnkr.co/edit/DUugd04ZRNoZm0HxrZHV)
